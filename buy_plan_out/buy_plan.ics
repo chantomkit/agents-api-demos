@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//buy-plan//EN
+BEGIN:VEVENT
+UID:20261130-1077694594405743463@buy-plan
+DTSTAMP:20261128T154830Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Wait for the sale: Sony WH-1000XM5 @ John Lewis
+DESCRIPTION:£26.11 above the 90-day low (£152.99)\; Cyber Monday is Mon 30 Nov.
+URL:https://www.johnlewis.com/sony-wh-1000xm5-noise-cancelling-wireless-bluetooth-high-resolution-audio-over-ear-headphones-with-mic-remote/black/p6229813
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201-7981502351685442691@buy-plan
+DTSTAMP:20261128T154830Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Buy before deadline: Kindle Paperwhite 16GB @ Currys
+DESCRIPTION:£119.99 is at or below the 90-day low (£119.00)\; deal ends Tue 01 Dec\; cheapest of 2 store(s).
+URL:https://www.currys.co.uk/products/amazon-kindle-paperwhite-2024-7-ereader-16-gb-black-10272379.html
+END:VEVENT
+BEGIN:VEVENT
+UID:20261130-9112778800168182137@buy-plan
+DTSTAMP:20261128T154830Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Wait for the sale: Anker PowerCore 20000 @ Currys
+DESCRIPTION:£9.00 above the 90-day low (£29.99)\; Cyber Monday is Mon 30 Nov.
+URL:https://www.currys.co.uk/products/anker-powercore-20000-mah-30-w-portable-power-bank-black-10283088.html
+END:VEVENT
+END:VCALENDAR

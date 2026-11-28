@@ -1,0 +1,143 @@
+{
+  "items": [
+    "Sony WH-1000XM5",
+    "Kindle Paperwhite 16GB",
+    "Anker PowerCore 20000"
+  ],
+  "today": "2026-11-28",
+  "answers": {
+    "store:Currys": {
+      "store": "Currys",
+      "offers": [
+        {
+          "item_query": "Sony WH-1000XM5",
+          "matched_title": "SONY WH-1000XM5 Wireless Bluetooth Noise-Cancelling Headphones \u2013 Midnight Blue",
+          "product_url": "https://www.currys.co.uk/products/sony-wh1000xm5-wireless-bluetooth-noisecancelling-headphones-midnight-blue-10249155.html",
+          "price_gbp": 199.0,
+          "was_price_gbp": 229.0,
+          "promo_text": "Must end Tuesday",
+          "offer_ends": "Must end Tuesday",
+          "in_stock": true
+        },
+        {
+          "item_query": "Kindle Paperwhite 16GB",
+          "matched_title": "AMAZON Kindle Paperwhite (2024) 7\" eReader \u2013 16 GB, Black",
+          "product_url": "https://www.currys.co.uk/products/amazon-kindle-paperwhite-2024-7-ereader-16-gb-black-10272379.html",
+          "price_gbp": 119.99,
+          "was_price_gbp": 184.99,
+          "promo_text": "Must end Tuesday",
+          "offer_ends": "Must end Tuesday",
+          "in_stock": true
+        },
+        {
+          "item_query": "Anker PowerCore 20000",
+          "matched_title": "ANKER PowerCore 20000 mAh 30 W Portable Power Bank \u2013 Black",
+          "product_url": "https://www.currys.co.uk/products/anker-powercore-20000-mah-30-w-portable-power-bank-black-10283088.html",
+          "price_gbp": 38.99,
+          "was_price_gbp": 39.99,
+          "promo_text": null,
+          "offer_ends": null,
+          "in_stock": true
+        }
+      ]
+    },
+    "store:John Lewis": {
+      "store": "John Lewis",
+      "offers": [
+        {
+          "item_query": "Sony WH-1000XM5",
+          "matched_title": "Sony WH-1000XM5 Noise Cancelling Wireless Bluetooth High Resolution Audio Over-Ear Headphones with Mic/Remote, Black",
+          "product_url": "https://www.johnlewis.com/sony-wh-1000xm5-noise-cancelling-wireless-bluetooth-high-resolution-audio-over-ear-headphones-with-mic-remote/black/p6229813",
+          "price_gbp": 179.1,
+          "was_price_gbp": null,
+          "promo_text": "Price matched",
+          "offer_ends": null,
+          "in_stock": true
+        },
+        {
+          "item_query": "Kindle Paperwhite 16GB",
+          "matched_title": "Amazon Kindle Paperwhite (2024), Waterproof eReader, 7\" High Resolution Illuminated Touch Screen with Adjustable Warm Light, 16GB, with Special Offers, Black",
+          "product_url": "https://www.johnlewis.com/amazon-kindle-paperwhite-2024-waterproof-ereader-7-inch-high-resolution-illuminated-touch-screen-with-adjustable-warm-light-16gb-with-special-offers/black/p112750421",
+          "price_gbp": 119.99,
+          "was_price_gbp": null,
+          "promo_text": "Price matched",
+          "offer_ends": null,
+          "in_stock": true
+        },
+        {
+          "item_query": "Anker PowerCore 20000",
+          "matched_title": null,
+          "product_url": null,
+          "price_gbp": null,
+          "was_price_gbp": null,
+          "promo_text": null,
+          "offer_ends": null,
+          "in_stock": null
+        }
+      ]
+    },
+    "store:AO": {
+      "store": "AO",
+      "offers": [
+        {
+          "item_query": "Sony WH-1000XM5",
+          "matched_title": null,
+          "product_url": null,
+          "price_gbp": null,
+          "was_price_gbp": null,
+          "promo_text": null,
+          "offer_ends": null,
+          "in_stock": null
+        },
+        {
+          "item_query": "Kindle Paperwhite 16GB",
+          "matched_title": null,
+          "product_url": null,
+          "price_gbp": null,
+          "was_price_gbp": null,
+          "promo_text": null,
+          "offer_ends": null,
+          "in_stock": null
+        },
+        {
+          "item_query": "Anker PowerCore 20000",
+          "matched_title": null,
+          "product_url": null,
+          "price_gbp": null,
+          "was_price_gbp": null,
+          "promo_text": null,
+          "offer_ends": null,
+          "in_stock": null
+        }
+      ]
+    },
+    "history": {
+      "items": [
+        {
+          "item_query": "Sony WH-1000XM5",
+          "lowest_90d_gbp": 152.99,
+          "lowest_90d_date": null,
+          "current_lowest_gbp": 178.99,
+          "current_lowest_store": "Ask Direct",
+          "page_url": "https://pricespy.co.uk/product.php?p=6219512"
+        },
+        {
+          "item_query": "Kindle Paperwhite 16GB",
+          "lowest_90d_gbp": 119.0,
+          "lowest_90d_date": null,
+          "current_lowest_gbp": 119.0,
+          "current_lowest_store": "Very",
+          "page_url": "https://pricespy.co.uk/product.php?p=13948967"
+        },
+        {
+          "item_query": "Anker PowerCore 20000",
+          "lowest_90d_gbp": 29.99,
+          "lowest_90d_date": null,
+          "current_lowest_gbp": 38.99,
+          "current_lowest_store": "Currys",
+          "page_url": "https://pricespy.co.uk/product.php?p=13952452"
+        }
+      ]
+    }
+  }
+}
